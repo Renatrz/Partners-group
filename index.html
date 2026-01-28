@@ -1,0 +1,292 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Partners-group — Партнерство для ютуберов</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-content">
+      <div class="brand">
+        <span class="brand-mark">PG</span>
+        <div>
+          <h1>Partners-group</h1>
+          <p>Платформа для сотрудничества с ютуберами</p>
+        </div>
+      </div>
+      <nav class="nav">
+        <button class="nav-link" data-section="home">Главная</button>
+        <button class="nav-link" data-section="partners">Партнеры</button>
+        <button class="nav-link" data-section="performers">Исполнители</button>
+        <button class="nav-link" data-section="contacts">Контакты</button>
+        <button class="nav-link" data-section="login">Login</button>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section id="home" class="section active">
+      <div class="container hero">
+        <div>
+          <h2>Подключайтесь к прозрачному партнерству</h2>
+          <p>
+            Partners-group помогает ютуберам находить надежных партнеров, фиксировать договоренности и получать выплаты
+            без лишней бюрократии. Мы берем на себя модерацию, контроль выполнения и поддержку.
+          </p>
+          <ul class="feature-list">
+            <li>Единый кабинет для работы с партнерами и договорами.</li>
+            <li>Модератор создает аккаунт и сопровождает все сделки.</li>
+            <li>Прозрачный кошелек и история операций.</li>
+          </ul>
+          <div class="cta-group">
+            <button class="primary" data-section="login">Войти в кабинет</button>
+            <button class="ghost" data-section="contacts">Связаться с нами</button>
+          </div>
+        </div>
+        <div class="card highlight">
+          <h3>Как это работает</h3>
+          <ol>
+            <li>Модератор создает аккаунт ютубера.</li>
+            <li>Партнеры добавляются в кабинет и согласуются.</li>
+            <li>Договоры хранятся централизованно.</li>
+            <li>Выплаты отражаются в кошельке.</li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <section id="partners" class="section">
+      <div class="container">
+        <h2>Партнеры</h2>
+        <p>Мы подбираем бренды и продюсеров, которым важна репутация, прозрачность и долгосрочное сотрудничество.</p>
+        <div class="grid">
+          <div class="card">
+            <h3>Brandline</h3>
+            <p>Фокус на нативной интеграции и поддержке контент-креаторов.</p>
+          </div>
+          <div class="card">
+            <h3>MediaCraft</h3>
+            <p>Работа с рекламными форматами и спецпроектами.</p>
+          </div>
+          <div class="card">
+            <h3>CreatorHub</h3>
+            <p>Долгосрочные кампании и экспертные продюсеры.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="performers" class="section">
+      <div class="container">
+        <h2>Исполнители</h2>
+        <p>
+          Отдельные команды по сценариям, монтажу и дизайну помогают ютуберам качественно выполнять партнерские проекты.
+        </p>
+        <div class="grid">
+          <div class="card">
+            <h3>Сценаристы</h3>
+            <p>Помогаем адаптировать рекламный месседж под ваш контент.</p>
+          </div>
+          <div class="card">
+            <h3>Монтаж</h3>
+            <p>Сборка материала, адаптация форматов и финальный контроль.</p>
+          </div>
+          <div class="card">
+            <h3>Дизайн</h3>
+            <p>Превью, графика и визуальная поддержка выпусков.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contacts" class="section">
+      <div class="container">
+        <h2>Контакты</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Связаться</h3>
+            <p>Пишите нам, если хотите подключиться к платформе.</p>
+            <p><strong>Email:</strong> hello@partners-group.io</p>
+            <p><strong>Telegram:</strong> @partners_group</p>
+          </div>
+          <div class="card">
+            <h3>Часы работы</h3>
+            <p>Пн–Пт: 10:00–19:00 (MSK)</p>
+            <p>Сб: 12:00–17:00</p>
+            <p>Вс: выходной</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="login" class="section">
+      <div class="container">
+        <h2>Вход</h2>
+        <div class="grid">
+          <div class="card">
+            <h3>Личный кабинет</h3>
+            <p>Выберите роль и авторизуйтесь для доступа к кабинету.</p>
+            <form id="login-form">
+              <label>
+                Роль
+                <select name="role">
+                  <option value="youtuber">Ютубер</option>
+                  <option value="admin">Модератор</option>
+                </select>
+              </label>
+              <label>
+                Имя пользователя
+                <input type="text" name="username" placeholder="Введите имя" required />
+              </label>
+              <button type="submit" class="primary">Войти</button>
+            </form>
+            <p class="hint">Если вы ютубер, аккаунт должен быть создан модератором.</p>
+          </div>
+          <div class="card">
+            <h3>Что дальше?</h3>
+            <ul class="feature-list">
+              <li>Управляйте партнерами и договорами.</li>
+              <li>Следите за балансом кошелька.</li>
+              <li>Получайте поддержку модератора.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="dashboard" class="section">
+      <div class="container">
+        <div class="dashboard-header">
+          <div>
+            <h2>Личный кабинет</h2>
+            <p id="dashboard-user">Добро пожаловать!</p>
+          </div>
+          <button id="logout" class="ghost">Выйти</button>
+        </div>
+
+        <div class="dashboard-grid">
+          <aside class="tabs">
+            <button class="tab active" data-tab="info">Моя информация</button>
+            <button class="tab" data-tab="partners">Мои партнеры</button>
+            <button class="tab" data-tab="wallet">Мой кошелек</button>
+            <button class="tab" data-tab="contracts">Мои договоры</button>
+            <button class="tab admin-only" data-tab="admin">Админ панель</button>
+          </aside>
+
+          <div class="tab-content">
+            <div class="tab-panel active" data-panel="info">
+              <h3>Моя информация</h3>
+              <div class="card">
+                <p><strong>Имя:</strong> <span data-field="name"></span></p>
+                <p><strong>Роль:</strong> <span data-field="role"></span></p>
+                <p><strong>Дата создания:</strong> <span data-field="created"></span></p>
+                <p><strong>Контакты:</strong> <span data-field="contact"></span></p>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="partners">
+              <h3>Мои партнеры</h3>
+              <div class="card">
+                <ul id="partner-list" class="list"></ul>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="wallet">
+              <h3>Мой кошелек</h3>
+              <div class="card">
+                <p class="balance">Баланс: <span id="wallet-balance"></span></p>
+                <ul id="wallet-history" class="list"></ul>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="contracts">
+              <h3>Мои договоры</h3>
+              <div class="card">
+                <ul id="contracts-list" class="list"></ul>
+              </div>
+            </div>
+
+            <div class="tab-panel" data-panel="admin">
+              <h3>Админ панель</h3>
+              <div class="grid">
+                <div class="card">
+                  <h4>Создать аккаунт ютубера</h4>
+                  <form id="create-user-form">
+                    <label>
+                      Имя
+                      <input type="text" name="name" required />
+                    </label>
+                    <label>
+                      Контакт
+                      <input type="text" name="contact" placeholder="email/telegram" required />
+                    </label>
+                    <button type="submit" class="primary">Создать</button>
+                  </form>
+                </div>
+                <div class="card">
+                  <h4>Добавить партнера</h4>
+                  <form id="add-partner-form">
+                    <label>
+                      Ютубер
+                      <select name="user"></select>
+                    </label>
+                    <label>
+                      Название партнера
+                      <input type="text" name="partner" required />
+                    </label>
+                    <button type="submit" class="primary">Добавить</button>
+                  </form>
+                </div>
+                <div class="card">
+                  <h4>Пополнить кошелек</h4>
+                  <form id="add-balance-form">
+                    <label>
+                      Ютубер
+                      <select name="user"></select>
+                    </label>
+                    <label>
+                      Сумма (₽)
+                      <input type="number" name="amount" min="1" required />
+                    </label>
+                    <button type="submit" class="primary">Начислить</button>
+                  </form>
+                </div>
+                <div class="card">
+                  <h4>Добавить договор</h4>
+                  <form id="add-contract-form">
+                    <label>
+                      Ютубер
+                      <select name="user"></select>
+                    </label>
+                    <label>
+                      Название файла
+                      <input type="text" name="title" required />
+                    </label>
+                    <label>
+                      Содержание
+                      <textarea name="content" rows="3" required></textarea>
+                    </label>
+                    <button type="submit" class="primary">Добавить</button>
+                  </form>
+                </div>
+              </div>
+              <p class="hint">Админ может управлять пользователями и их данными в режиме реального времени.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-content">
+      <p>© 2024 Partners-group. Все права защищены.</p>
+      <span>Минималистичная платформа для сотрудничества с ютуберами.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
